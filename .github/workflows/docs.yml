@@ -51,6 +51,10 @@ jobs:
         run: |
           npm run check
           npm run check:api
+      - name: Check configuration doc links
+        run: |
+          node scripts/check-doc-config-links.test.mjs
+          node scripts/check-doc-config-links.mjs
 
       - name: Build
         working-directory: docs/nx-site

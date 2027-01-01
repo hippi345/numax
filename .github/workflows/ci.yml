@@ -26,6 +26,8 @@ jobs:
         run: |
           node scripts/check-workflow-action-pins.test.mjs
           node scripts/check-workflow-action-pins.mjs
+          node scripts/check-doc-config-links.test.mjs
+          node scripts/check-doc-config-links.mjs
       - name: Check advisories, licenses, bans, and sources
         uses: EmbarkStudios/cargo-deny-action@c3bbe7e4e3f7baeee1a3dd9aec0a3b2aded580fb # v2.1.1
 
